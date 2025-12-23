@@ -443,4 +443,4 @@ For issues, questions, or contributions, please open an issue on the repository.
 
 ---
 
-**Built with FastAPI, SQLAlchemy, and modern Python best practices.**
+**Built with FastAPI, SQLAlchemy, and modern Python best practices by Tochukwu.**
